@@ -20,7 +20,7 @@ const App = () => {
                 marginBottom: "50px",
               }}
             >
-              Hello, I'm <span>Vinay Matta.</span>
+              Hello, I'm <span>Silver Suite.</span>
             </h1>
             <h2
               style={{

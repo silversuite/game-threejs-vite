@@ -18,7 +18,7 @@ const Contact = () => {
     setDisabled(true);
     axios({
       method: "POST",
-      url: "https://vinay-matta-server.herokuapp.com/send",
+      url: "https://silver-suite.vercel.app/send",
       // url: "http://localhost:3001/send",
       headers: { "Content-Type": "application/json" },
       data: { name: name, email: email, subject: subject, message: message },
